@@ -19,8 +19,8 @@ Zone id `01d09554f7ac20cd5ebb6cd5606f3983`, status pending. **Nameservers: elle.
 - CNAME _domainconnect → _domainconnect.gd.domaincontrol.com
 
 Probed and absent publicly: DKIM (google/default/selector1/2/k1/s1), _dmarc, mail/webmail/autodiscover/ftp, DNSSEC (no DS).
-Not yet compared against a GoDaddy zone export (Ignacio out this week): run `tools/zonecheck.py` on one before the switch
-if possible, to catch subdomains public DNS can't reveal.
+Compared against Chris's GoDaddy zone export (2026-12-02 19:10) with `tools/zonecheck.py`: 14/14 records match,
+nothing missing, nothing extra.
 
 Preflight: everything passes except "zone pending" (title, tel 915-336-8531, CANONICAL_HOST www, sitemap on domain,
 no WAF/Bot Fight, no forwarding rules, no HubSpot aliases).
