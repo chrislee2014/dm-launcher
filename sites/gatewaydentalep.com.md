@@ -32,6 +32,6 @@ Rollback: remove the two Worker custom domains; recreate A @ 198.202.211.1 and C
 
 Verified 19:25 UTC (Webflow headers gone within ~2 min): apex 301 → https://www (path + query kept), http → https,
 www 200 from the Worker (title matches workers.dev), sitemap/robots 200, unknown path 404, both custom domains attached,
-MX ×5 unchanged, promo. → Redirect Pizza → /promo still lands on the promo page.
+MX ×5 unchanged, promo. still ends on its landing page (promo-gatewaydentalep.dentist-near-me.com, "El Paso Dental Specials").
 
 Sheet not updated (broker blocked by the "Migrated" column): Q = Yes needed on row 139; delete duplicate row 124 (stale Hold).
