@@ -2,9 +2,16 @@ import json,os,re,sys,urllib.request,concurrent.futures as cf
 TOK=os.environ['CLOUDFLARE_API_TOKEN']; ACC=os.environ['CLOUDFLARE_ACCOUNT_ID']; HS=os.environ.get('HUBSPOT_API_TOKEN')
 WF=re.compile(r'^(198\.202\.211\.1|cdn\.webflow\.com|proxy-ssl\.webflow\.com)$')
 def cfapi(u):
-    r=urllib.request.Request('https://api.cloudflare.com/client/v4/'+u,headers={'Authorization':'Bearer '+TOK})
-    try: return json.load(urllib.request.urlopen(r,timeout=30))
-    except urllib.error.HTTPError as e: return json.load(e)
+    import time
+    for i in range(5):
+        r=urllib.request.Request('https://api.cloudflare.com/client/v4/'+u,headers={'Authorization':'Bearer '+TOK})
+        try: return json.load(urllib.request.urlopen(r,timeout=30))
+        except urllib.error.HTTPError as e:
+            if e.code in (429,500,502,503,504) and i<4: time.sleep(2*(i+1)); continue
+            return json.load(e)
+        except Exception:
+            if i<4: time.sleep(2*(i+1)); continue
+            raise
 def fetch(u):
     try:
         r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 preflight'}),timeout=25); return r.status, r.read().decode('utf-8','replace')
@@ -46,7 +53,8 @@ def pre(d):
     _,rb=fetch(f'https://{w}.dental-marketing.workers.dev/robots.txt'); sm=re.findall(r'(?i)sitemap:\s*(\S+)',rb)
     o['sitemap']=sm[0] if sm else None
     if not sm or d not in sm[0]: o['problems'].append('sitemap not on domain')
-    recs=cfapi(f"zones/{z['id']}/dns_records?per_page=500")['result']
+    recs=cfapi(f"zones/{z['id']}/dns_records?per_page=500").get('result')
+    if recs is None: o['problems'].append('could not read DNS records'); return o
     web=[r for r in recs if r['name'] in (d,'www.'+d) and r['type'] in('A','AAAA','CNAME')]
     o['web']=[f"{r['type']} {'@' if r['name']==d else 'www'} {r['content']}{' [P]' if r['proxied'] else ''}" for r in web]
     o['web_ids']=[{'id':r['id'],'type':r['type'],'name':r['name'],'content':r['content'],'proxied':r['proxied'],'ttl':r['ttl']} for r in web]
@@ -65,7 +73,7 @@ def pre(d):
     o['hubspot']=hubspot(d)
     return o
 doms=sys.argv[1].split(',')
-with cf.ThreadPoolExecutor(7) as ex: res=list(ex.map(pre,doms))
+with cf.ThreadPoolExecutor(4) as ex: res=list(ex.map(pre,doms))
 json.dump(res,open(sys.argv[2],'w'),indent=1)
 for o in res:
     print(f"{'OK ' if not o['problems'] else 'HOLD'} {o['domain']:<40} {(o.get('title') or '')[:55]:<55} {','.join(o.get('tel',[]))[:30]:<30} canon={o.get('canonical')} hs={o.get('hubspot') if isinstance(o.get('hubspot'),str) else o.get('hubspot',{}).get('aliases')} {'| '+'; '.join(o['problems']) if o['problems'] else ''}")

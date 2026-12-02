@@ -1,0 +1,576 @@
+[
+ {
+  "domain": "bloomdentistryhtx.com",
+  "problems": [],
+  "worker": "bloomdentistryhtx-com",
+  "zone": "dbfe4b3a711078ccb11d48e3f5796788",
+  "deploy": "2026-12-02T15:11 judith.sequen@dentalmarketing.com",
+  "canonical": "www.bloomdentistryhtx.com",
+  "title": "Bloom Dentistry | Trusted Family Dentist in Sugar Land, TX",
+  "tel": [
+   "tel:+18322418025"
+  ],
+  "sitemap": "https://www.bloomdentistryhtx.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "79926e3189cd6cc85938e829e71f520c",
+    "type": "A",
+    "name": "bloomdentistryhtx.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "0e9c62c70cb3054aada69c840d3bf0f3",
+    "type": "CNAME",
+    "name": "www.bloomdentistryhtx.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "hampsteadpediatricdentistry.com",
+  "problems": [],
+  "worker": "hampsteadpediatricdentistry-com",
+  "zone": "7ec5edb6c979e55d088c81353ab5e8ca",
+  "deploy": "2026-12-02T15:12 judith.sequen@dentalmarketing.com",
+  "canonical": "www.hampsteadpediatricdentistry.com",
+  "title": "Pediatric Dentist in Hampstead, NC | Hampstead Pediatric Dentistry",
+  "tel": [
+   "tel:+19104057554"
+  ],
+  "sitemap": "https://www.hampsteadpediatricdentistry.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "53d85714e150bd0f9ec304cabcc2a97e",
+    "type": "A",
+    "name": "hampsteadpediatricdentistry.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "c153c1ebc4ae52505a5e981f807f5b95",
+    "type": "CNAME",
+    "name": "www.hampsteadpediatricdentistry.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "kennerdentalcompany.com",
+  "problems": [],
+  "worker": "kennerdentalcompany-com",
+  "zone": "c6fa45f20290a256c2f518aa164fdbd7",
+  "deploy": "2026-12-02T15:12 judith.sequen@dentalmarketing.com",
+  "canonical": "www.kennerdentalcompany.com",
+  "title": "Trusted Dentist in Kenner, LA | Kenner Dental Company",
+  "tel": [
+   "tel:+15043183394"
+  ],
+  "sitemap": "https://www.kennerdentalcompany.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "85a8213f26efa48e0967f869d6842046",
+    "type": "A",
+    "name": "kennerdentalcompany.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "514dec7bdd827180c475e58a25e8d514",
+    "type": "CNAME",
+    "name": "www.kennerdentalcompany.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "peachysmilesnc.com",
+  "problems": [],
+  "worker": "peachysmilesnc-com",
+  "zone": "d95ceddb578840d48501a54f55720dc1",
+  "deploy": "2026-12-02T15:12 judith.sequen@dentalmarketing.com",
+  "canonical": "www.peachysmilesnc.com",
+  "title": "Peachy Smiles | Family Dentist in Chapel Hill, NC",
+  "tel": [
+   "tel:+19197693933"
+  ],
+  "sitemap": "https://www.peachysmilesnc.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "63757aa8409ecd700558712fd1b750da",
+    "type": "A",
+    "name": "peachysmilesnc.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "2d31ddb352a2ed941e05b7e444eb549a",
+    "type": "CNAME",
+    "name": "www.peachysmilesnc.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "revivedentistrymi.com",
+  "problems": [],
+  "worker": "revivedentistrymi-com",
+  "zone": "35f07b6f68b7b645fe1bfa7325189a41",
+  "deploy": "2026-12-02T15:12 judith.sequen@dentalmarketing.com",
+  "canonical": "www.revivedentistrymi.com",
+  "title": "Revive Dentistry in Shelby Township, MI | Family Dentist in",
+  "tel": [
+   "tel:+15867846209"
+  ],
+  "sitemap": "https://www.revivedentistrymi.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "423ae2b9685f898fb29cf978c3a7423e",
+    "type": "A",
+    "name": "revivedentistrymi.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "eace5f47d124c24e444224dac4c13328",
+    "type": "CNAME",
+    "name": "www.revivedentistrymi.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "rsdentalandimplants.com",
+  "problems": [],
+  "worker": "rsdentalandimplants-com",
+  "zone": "99da5cfe70b631443dea27e3ac805150",
+  "deploy": "2026-12-02T15:12 judith.sequen@dentalmarketing.com",
+  "canonical": "www.rsdentalandimplants.com",
+  "title": "Radiant Smiles Dental &amp; Implant Center | Pace, FL Dentist",
+  "tel": [
+   "tel:+18504460356"
+  ],
+  "sitemap": "https://www.rsdentalandimplants.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "15e1ac09606a62453847966caba56fd5",
+    "type": "A",
+    "name": "rsdentalandimplants.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "e5b28be8bbf22a48d159d94f57073af7",
+    "type": "CNAME",
+    "name": "www.rsdentalandimplants.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "smilehausdentalstudio.com",
+  "problems": [],
+  "worker": "smilehausdentalstudio-com",
+  "zone": "a41fb74d3498426196d78f5270277616",
+  "deploy": "2026-12-02T15:13 judith.sequen@dentalmarketing.com",
+  "canonical": "smilehausdentalstudio.com",
+  "title": "Smile Haus Dental Studio | Coming January 2027 | Dyer, IN",
+  "tel": [],
+  "sitemap": "https://smilehausdentalstudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "ce04c0c5a688494bd2f6785f031d067f",
+    "type": "A",
+    "name": "smilehausdentalstudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "6350484633eb9227d60d1ef511989ab0",
+    "type": "CNAME",
+    "name": "www.smilehausdentalstudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "sacredsmilestx.com",
+  "problems": [],
+  "worker": "sacredsmilestx-com",
+  "zone": "223370363bc5bbe01edf74525ad500f3",
+  "deploy": "2026-12-02T15:13 judith.sequen@dentalmarketing.com",
+  "canonical": "www.sacredsmilestx.com",
+  "title": "Sacred Smiles | Trusted Dentist in Northlake, TX",
+  "tel": [
+   "tel:+12145717595"
+  ],
+  "sitemap": "https://www.sacredsmilestx.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "de7c3746d9479a829622f8d17f34151d",
+    "type": "A",
+    "name": "sacredsmilestx.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "5fcd5850bee1b3664ff07b9b59d1e3a5",
+    "type": "CNAME",
+    "name": "www.sacredsmilestx.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "mylakesidefamilydental.com",
+  "problems": [],
+  "worker": "mylakesidefamilydental-com",
+  "zone": "fca4b973be0a289c8946ff45d63be895",
+  "deploy": "2026-12-02T15:13 judith.sequen@dentalmarketing.com",
+  "canonical": "www.mylakesidefamilydental.com",
+  "title": "Dentist in Hendersonville, TN | Lakeside Family Dental",
+  "tel": [
+   "tel:+16152741728"
+  ],
+  "sitemap": "https://www.mylakesidefamilydental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "b955851f0e98513a4ab715fd356ada47",
+    "type": "A",
+    "name": "mylakesidefamilydental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "435a4c6a36270f574f5d446a3990d7f4",
+    "type": "CNAME",
+    "name": "www.mylakesidefamilydental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "orwigdentalco.com",
+  "problems": [],
+  "worker": "orwigdentalco-com",
+  "zone": "1530d8ba25a79746ad7833b441afa432",
+  "deploy": "2026-12-02T15:13 judith.sequen@dentalmarketing.com",
+  "canonical": "www.orwigdentalco.com",
+  "title": "Family Dentist in Indianola, IA | Orwig Dental Co.",
+  "tel": [
+   "tel:+15157052907"
+  ],
+  "sitemap": "https://www.orwigdentalco.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "c3f62b2ab8d6893f95f633427ece5f37",
+    "type": "A",
+    "name": "orwigdentalco.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "a520e0d63f1c8e789f026c9ef053ac14",
+    "type": "CNAME",
+    "name": "www.orwigdentalco.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "spdentistry.us",
+  "problems": [],
+  "worker": "spdentistry-us",
+  "zone": "2060d3ec50adcb16ef3755f2d0d9161c",
+  "deploy": "2026-12-02T15:13 judith.sequen@dentalmarketing.com",
+  "canonical": "www.spdentistry.us",
+  "title": "SP Dentistry Brookshire TX | Trusted Family Dental Care",
+  "tel": [
+   "tel:+13465664605"
+  ],
+  "sitemap": "https://www.spdentistry.us/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "76656ba4388c046d662f0d02b45f05ea",
+    "type": "A",
+    "name": "spdentistry.us",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "a1273d8f4e8af264f4b87f186c27c4f4",
+    "type": "CNAME",
+    "name": "www.spdentistry.us",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "figtreedentalstudio.com",
+  "problems": [],
+  "worker": "figtreedentalstudio-com",
+  "zone": "6ca0966933b42500f41f4f344caad90b",
+  "deploy": "2026-12-02T15:13 judith.sequen@dentalmarketing.com",
+  "canonical": "www.figtreedentalstudio.com",
+  "title": "Fig Tree Dental Studio | Premier Dentist in Houston, TX",
+  "tel": [
+   "tel:+17135381232"
+  ],
+  "sitemap": "https://www.figtreedentalstudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "8056f4bf990310ed7318013a31e358e1",
+    "type": "A",
+    "name": "figtreedentalstudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "b2efb9450e502ae88de1db4e2b69c87d",
+    "type": "CNAME",
+    "name": "www.figtreedentalstudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.figtreedentalstudio.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "coastalsmilesca.com",
+  "problems": [],
+  "worker": "coastalsmilesca-com",
+  "zone": "7072e38424a295f4e5983e712fa93af3",
+  "deploy": "2026-12-02T15:14 judith.sequen@dentalmarketing.com",
+  "canonical": "www.coastalsmilesca.com",
+  "title": "Modern Dentist in Costa Mesa, CA | Coastal Smiles",
+  "tel": [
+   "tel:+19499904969"
+  ],
+  "sitemap": "https://www.coastalsmilesca.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "a85f4de9a23681893b4a7e1893de2568",
+    "type": "A",
+    "name": "coastalsmilesca.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "13c96721df71886bd91743cef8e9172e",
+    "type": "CNAME",
+    "name": "www.coastalsmilesca.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "granddental.ca",
+  "problems": [],
+  "worker": "granddental-ca",
+  "zone": "5bf97a35d0e05d66ac1066f3d57a4ab1",
+  "deploy": "2026-12-02T15:14 judith.sequen@dentalmarketing.com",
+  "canonical": "www.granddental.ca",
+  "title": "Grand Dental | Top Dentist in Surrey, BC",
+  "tel": [
+   "tel:+17787204951"
+  ],
+  "sitemap": "https://www.granddental.ca/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "59623587fd7646cc45ea047d5ddfac96",
+    "type": "A",
+    "name": "granddental.ca",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "e317edbbf9cb5c46cc8d53495ab05e48",
+    "type": "CNAME",
+    "name": "www.granddental.ca",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]

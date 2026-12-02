@@ -1,0 +1,114 @@
+[
+ {
+  "domain": "bloomdentistryhtx.com",
+  "snapshot": [
+   "A bloomdentistryhtx.com 198.202.211.1 proxied=False",
+   "CNAME www.bloomdentistryhtx.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "hampsteadpediatricdentistry.com",
+  "snapshot": [
+   "A hampsteadpediatricdentistry.com 198.202.211.1 proxied=False",
+   "CNAME www.hampsteadpediatricdentistry.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "kennerdentalcompany.com",
+  "snapshot": [
+   "A kennerdentalcompany.com 198.202.211.1 proxied=False",
+   "CNAME www.kennerdentalcompany.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "peachysmilesnc.com",
+  "snapshot": [
+   "A peachysmilesnc.com 198.202.211.1 proxied=False",
+   "CNAME www.peachysmilesnc.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "revivedentistrymi.com",
+  "snapshot": [
+   "A revivedentistrymi.com 198.202.211.1 proxied=False",
+   "CNAME www.revivedentistrymi.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "rsdentalandimplants.com",
+  "snapshot": [
+   "A rsdentalandimplants.com 198.202.211.1 proxied=False",
+   "CNAME www.rsdentalandimplants.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "smilehausdentalstudio.com",
+  "snapshot": [
+   "A smilehausdentalstudio.com 198.202.211.1 proxied=False",
+   "CNAME www.smilehausdentalstudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "sacredsmilestx.com",
+  "snapshot": [
+   "A sacredsmilestx.com 198.202.211.1 proxied=False",
+   "CNAME www.sacredsmilestx.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "mylakesidefamilydental.com",
+  "snapshot": [
+   "A mylakesidefamilydental.com 198.202.211.1 proxied=False",
+   "CNAME www.mylakesidefamilydental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "orwigdentalco.com",
+  "snapshot": [
+   "A orwigdentalco.com 198.202.211.1 proxied=False",
+   "CNAME www.orwigdentalco.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "spdentistry.us",
+  "snapshot": [
+   "A spdentistry.us 198.202.211.1 proxied=False",
+   "CNAME www.spdentistry.us cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "figtreedentalstudio.com",
+  "snapshot": [
+   "A figtreedentalstudio.com 198.202.211.1 proxied=False",
+   "CNAME www.figtreedentalstudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "coastalsmilesca.com",
+  "snapshot": [
+   "A coastalsmilesca.com 198.202.211.1 proxied=False",
+   "CNAME www.coastalsmilesca.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "granddental.ca",
+  "snapshot": [
+   "A granddental.ca 198.202.211.1 proxied=False",
+   "CNAME www.granddental.ca cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]
