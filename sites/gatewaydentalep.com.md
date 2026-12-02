@@ -1,4 +1,4 @@
-# gatewaydentalep.com (Gateway Family Dental, El Paso) — staged 2026-12-02
+# gatewaydentalep.com (Gateway Family Dental, El Paso) — launched 2026-12-02
 
 Batch 3. Account owner William D. (Bill). Registrar + DNS: GoDaddy (ns73/ns74.domaincontrol.com), delegated access.
 Client approval: Yes (sheet row 139). Duplicate row 124 carries a stale Hold ("sync doctor updates before cutover").
@@ -25,6 +25,13 @@ nothing missing, nothing extra.
 Preflight: everything passes except "zone pending" (title, tel 915-336-8531, CANONICAL_HOST www, sitemap on domain,
 no WAF/Bot Fight, no forwarding rules, no HubSpot aliases).
 
-## Next
-1. Switch nameservers at GoDaddy to elle/rodney (Ignacio out until next week).
-2. Launch: preflight + tools/launch.py, or the daily check once the zone is active. Clear the Hold on row 124 / delete the duplicate first, or the daily check skips it.
+## Launch (2026-12-02)
+Chris switched the nameservers at GoDaddy to elle/rodney ~19:20 UTC; activation_check → zone active 19:22.
+Fresh preflight all OK; cutover 19:23 UTC with tools/launch.py (write check, Webflow pair deleted, www + apex attached).
+Rollback: remove the two Worker custom domains; recreate A @ 198.202.211.1 and CNAME www cdn.webflow.com (DNS only).
+
+Verified 19:25 UTC (Webflow headers gone within ~2 min): apex 301 → https://www (path + query kept), http → https,
+www 200 from the Worker (title matches workers.dev), sitemap/robots 200, unknown path 404, both custom domains attached,
+MX ×5 unchanged, promo. → Redirect Pizza → /promo still lands on the promo page.
+
+Sheet not updated (broker blocked by the "Migrated" column): Q = Yes needed on row 139; delete duplicate row 124 (stale Hold).
