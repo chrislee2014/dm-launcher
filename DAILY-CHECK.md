@@ -9,7 +9,7 @@ this file, RUNBOOK.md, PITFALLS.md and sites/ are what carry over.
 | What | How |
 |---|---|
 | Work list | "Webflow to Astro Migration - Control Sheet", tab **Roxy - Batches** (sheet `1FgGnVN1N7Rq07gR9XE3qPobIdyp6yAnS9Fa7wdL4hNU`) |
-| Read / write the sheet | n8n **Broker: Migration Sheet (Roxy - Batches)** (`s6Rza5KbcVdiBOp1`): `{action:"read"}`; `{action:"update", domain, launched:"Yes", note}` writes only P and Q, note appended. Uses n8n credential "Alfred Google Drive" (Alfred has edit access). Call with the n8n MCP `execute_workflow`, executionMode `production`, trigger `Broker Webhook`, `webhookData: {method:"POST", body:{...}}` |
+| Read / write the sheet | n8n **Broker: Migration Sheet (Roxy - Batches)** (`s6Rza5KbcVdiBOp1`): `{action:"read"}`; `{action:"update", domain, launched:"Yes", note}` writes only "Site Launched (Chris)" and "Launch Notes (Chris)" (found by header name, currently Q and R; inserting columns is safe), note appended. It refuses (409) if a domain appears on more than one row; report that instead of working around it. Uses n8n credential "Alfred Google Drive" (Alfred has edit access). Call with the n8n MCP `execute_workflow`, executionMode `production`, trigger `Broker Webhook`, `webhookData: {method:"POST", body:{...}}` |
 | DNS, Workers, WAF | Cloudflare API MCP, account Dental Marketing. **Fallback** if the MCP fails to connect (happened on the 2026-11-12 test run): the REST API with curl, `Authorization: Bearer $CLOUDFLARE_API_TOKEN`, account `$CLOUDFLARE_ACCOUNT_ID` (set in the task's environment; confirmed it reads zones, DNS, Workers, custom domains, rulesets, bot settings; write access unconfirmed). Never print the token. |
 | Alias lookup | HubSpot CRM API with curl, read-only: `POST https://api.hubapi.com/crm/v3/objects/companies/search` with `Authorization: Bearer $HUBSPOT_API_TOKEN` (env var on the task's environment; never print it), filter `domain EQ <domain>`, properties `name,domain,website,hs_additional_domains` |
 | Messages | Slack MCP (posts as **Alfred**). Channel `C0CG9QQ9MTN` (Chris, Roxy, Ignacio) |
@@ -61,7 +61,7 @@ this file, RUNBOOK.md, PITFALLS.md and sites/ are what carry over.
      Coming Soon on): **DM Judith** with exactly what's wrong and what to fix.
    - Anything else (zone not active, WAF/Bot rules, unexpected records): post in
      the channel tagging **Chris**, and tag Roxy/Ignacio if it's their step.
-   - Broker `update` with a dated note in Q. Do not touch P.
+   - Broker `update` with a dated note only (no `launched`).
 5. **Clean:** before deleting anything, prove you can write: re-save the apex
    record unchanged (`PATCH` with its current content, proxied and ttl). If that
    fails (no MCP and the token is read-only), do not launch: tag Chris in the
@@ -89,7 +89,7 @@ this file, RUNBOOK.md, PITFALLS.md and sites/ are what carry over.
      redirect.pizza step. Mention them in Judith's launch DM, not to Chris, and
      never delete them.
    - **Failed:** roll back (remove the custom domains, recreate the snapshotted
-     records), broker note in Q with the reason, tag **Chris** in the channel. If
+     records), broker note with the reason, tag **Chris** in the channel. If
      the cause is on Judith's side (build/config), DM Judith instead.
 6. **Log** every launch or failure in `sites/` (one file per domain or batch) and push. If the push fails (the scheduled session may not have push access), post the log text as a thread reply under the daily summary and say the push failed.
 6b. **Broken-domain sweep** (every run, detective): list active zones in our
