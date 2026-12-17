@@ -1,0 +1,10 @@
+[
+ {
+  "domain": "pinecreekdentalcalgary.ca",
+  "snapshot": [
+   "A pinecreekdentalcalgary.ca 198.202.211.1 proxied=False",
+   "CNAME www.pinecreekdentalcalgary.ca cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]

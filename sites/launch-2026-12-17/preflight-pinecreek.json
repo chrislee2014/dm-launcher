@@ -1,0 +1,94 @@
+[
+ {
+  "domain": "pinecreekdentalcalgary.ca",
+  "problems": [],
+  "worker": "pinecreekdentalcalgary-ca",
+  "zone": "5cc35a1fae39dcdfd5ffc60386ceaf15",
+  "deploy": "2026-12-17T14:18 judith.sequen@dentalmarketing.com",
+  "canonical": "www.pinecreekdentalcalgary.ca",
+  "title": "Trusted Dentist in Calgary, AB | Pine Creek Dental",
+  "tel": [
+   "tel:+15878158549"
+  ],
+  "sitemap": "https://www.pinecreekdentalcalgary.ca/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "a3ce298e3ee27104ebb1f20cd9a9e7af",
+    "type": "A",
+    "name": "pinecreekdentalcalgary.ca",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "2dafbbe5618eb798e4078d29f3fb23dc",
+    "type": "CNAME",
+    "name": "www.pinecreekdentalcalgary.ca",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "columbiafamilydentalcare.com",
+  "problems": [
+   "worker missing"
+  ],
+  "worker": "columbiafamilydentalcare-com",
+  "zone": "460d4433a205300809259996a4295581"
+ },
+ {
+  "domain": "drbeckford.com",
+  "problems": [
+   "CANONICAL_HOST empty",
+   "workers.dev 404",
+   "sitemap not on domain"
+  ],
+  "worker": "drbeckford-com",
+  "zone": "a0e2dd71bc1377a4a81a88e61d38f878",
+  "deploy": "2026-12-17T16:45 judith.sequen@dentalmarketing.com",
+  "canonical": null,
+  "title": null,
+  "tel": [],
+  "sitemap": null,
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "27bd1abe33a3b9e6e2c7a25e02b60841",
+    "type": "A",
+    "name": "drbeckford.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "990875159f6f19f25b1a37ccc1520de8",
+    "type": "CNAME",
+    "name": "www.drbeckford.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "domain": "kronadentistry.com",
+  "snapshot": [
+   "A kronadentistry.com 198.202.211.1 proxied=False",
+   "CNAME www.kronadentistry.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "pasadentaltx.com",
+  "snapshot": [
+   "A pasadentaltx.com 198.202.211.1 proxied=False",
+   "CNAME www.pasadentaltx.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "domain": "kronadentistry.com",
+  "problems": [],
+  "worker": "kronadentistry-com",
+  "zone": "edce0e02b5822bcdb52e07de26b42489",
+  "deploy": "2026-12-03T19:41 judith.sequen@dentalmarketing.com",
+  "canonical": "www.kronadentistry.com",
+  "title": "Krona Dentistry | Trusted Dentist in Arcola, TX | Family &amp; Cosmetic Care",
+  "tel": [
+   "tel:+18327207574"
+  ],
+  "sitemap": "https://www.kronadentistry.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "9da019055243a54d0285554836dfae8b",
+    "type": "A",
+    "name": "kronadentistry.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "45aaa2193f49dead6b74f37a233909ca",
+    "type": "CNAME",
+    "name": "www.kronadentistry.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "pasadentaltx.com",
+  "problems": [],
+  "worker": "pasadentaltx-com",
+  "zone": "844a3c1c9941c687a926ef39ecf58c8e",
+  "deploy": "2026-12-03T19:41 judith.sequen@dentalmarketing.com",
+  "canonical": "www.pasadentaltx.com",
+  "title": "Welcome to PasaDental in Pasadena, TX | Comprehensive Dental Care",
+  "tel": [
+   "tel:+15202018511"
+  ],
+  "sitemap": "https://www.pasadentaltx.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "43794b46707dd9ef064876a1cc75bd26",
+    "type": "A",
+    "name": "pasadentaltx.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "ec4b827ada4178ec5215790fef63df81",
+    "type": "CNAME",
+    "name": "www.pasadentaltx.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]
