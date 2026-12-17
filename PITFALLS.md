@@ -106,3 +106,13 @@ a TLS handshake failure even though its CNAME was correct. Cloudflare had marked
 hostname `moved` and deleted its certificate. Re-issuing SSL on the hostname (HTTP validation)
 restored it in about a minute. Delete any leftover pending zone for the same domain in our
 account, and include SaaS hostnames in the daily broken-domain sweep (status must be `active`/`active`).
+
+## 10. New zones come up empty: the import scan now waits for review (2026-12-17)
+
+Creating a zone with `jump_start: true` no longer imports records. The scan results sit in a review
+queue and the zone has 0 records until they are accepted:
+`POST zones/{id}/dns_records/scan/trigger`, then `GET zones/{id}/dns_records/scan/review`, then
+`POST .../scan/review` with `{"accepts":[...records, proxied:false]}`. The records take about a minute
+to appear after the accept. Switching nameservers on an empty zone would take the site and email
+down, so always confirm the record count. The scan still misses promo. (Redirect Pizza), visit.,
+and GoDaddy `_spfm` SPF sub-records (#8), so compare against public DNS afterwards.
