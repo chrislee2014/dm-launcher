@@ -43,3 +43,10 @@ The only Worker is `mariettaroswelldentist-com-webflow`, a raw Webflow export (d
 self-hosted assets, only an ASSETS binding: no CANONICAL_HOST, so no apex/www redirect). Asked
 Judith whether it's final. Also HubSpot's mariettaroswelldental.com → smileinstyledentists.com
 redirect lives outside our account.
+
+## Columbia Family Dental Care (afternoon)
+
+- columbiafamilydentalcare.com: zone was already active (cash/tia) but had no Worker; held earlier today.
+- Judith reported the buildout done. Preflight OK (pf7.json), phones match (443-830-3486), launched (launch7.json).
+- Verified: www 200 without x-wf headers after ~1 min, apex 301 to www. visit. CNAME left on Webflow.
+- Sheet row 69: P/Q = Yes, note appended (broker execution 76719).

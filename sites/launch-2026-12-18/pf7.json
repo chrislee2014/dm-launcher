@@ -1,0 +1,45 @@
+[
+ {
+  "domain": "columbiafamilydentalcare.com",
+  "problems": [],
+  "worker": "columbiafamilydentalcare-com",
+  "zone": "460d4433a205300809259996a4295581",
+  "deploy": "2026-12-18T17:09 judith.sequen@dentalmarketing.com",
+  "canonical": "www.columbiafamilydentalcare.com",
+  "title": "Trusted Dentist in Columbia, MD | Columbia Family Dental Care.",
+  "tel": [
+   "tel:+14438303486"
+  ],
+  "sitemap": "https://www.columbiafamilydentalcare.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "a4c141bf725b9f1899c12d18be46ecdb",
+    "type": "A",
+    "name": "columbiafamilydentalcare.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "79412a23f1e5d921eda703c95dfc0acf",
+    "type": "CNAME",
+    "name": "www.columbiafamilydentalcare.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.columbiafamilydentalcare.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]
