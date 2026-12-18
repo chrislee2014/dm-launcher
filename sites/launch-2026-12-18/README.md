@@ -21,3 +21,25 @@ Fame's "Coming Soon..." text is the empty doctor Fun Facts block; the old Webflo
 same placeholder, so it wasn't treated as a blocker.
 visit. on Almeda, Better Life and Creative Smiles still points at Webflow.
 Rollback records (deleted Webflow pair) are in launch4.json / launch5.json.
+
+## Second batch (afternoon)
+
+Chris switched NS; activation_check flipped all 7 zones active within a minute. All but Marietta
+passed preflight; phone numbers old vs new identical (see Mountain Grove note). All had their
+records checked against GoDaddy exports first (exact match; Marietta's MS= TXT differs only by
+an escaped trailing tab). Launched and verified (www 200, no Webflow headers, apex 301 → www).
+
+| Domain | NS | Note |
+|---|---|---|
+| hawriverdental.com | elle/rodney | |
+| hwy6dentistry.com | elle/rodney | visit. still on Webflow |
+| lakesidedentalgso.com | cash/tia | HubSpot said "launch under http://lakesidedentalgso.com/", but the old site already 301'd apex → www, so www canonical kept |
+| mayflowerdentalcare.com | cash/tia | |
+| monarchdentalstudio.com | elle/rodney | |
+| mountaingrovedental.com | cash/tia | old Webflow CTA buttons used 432-300-7028; new build uses 845-295-1575 (flagged to Judith) |
+
+**mariettaroswelldentist.com: held.** Zone active, still on the Webflow records (no outage).
+The only Worker is `mariettaroswelldentist-com-webflow`, a raw Webflow export (data-wf-site markup,
+self-hosted assets, only an ASSETS binding: no CANONICAL_HOST, so no apex/www redirect). Asked
+Judith whether it's final. Also HubSpot's mariettaroswelldental.com → smileinstyledentists.com
+redirect lives outside our account.

@@ -1,0 +1,258 @@
+[
+ {
+  "domain": "hawriverdental.com",
+  "problems": [],
+  "worker": "hawriverdental-com",
+  "zone": "19d7a5d9cdc80ce3b57d53c6c26b2776",
+  "deploy": "2026-12-17T14:20 judith.sequen@dentalmarketing.com",
+  "canonical": "www.hawriverdental.com",
+  "title": "Dentist in Greensboro, NC | Haw River Dental | Dr. Colten Butler",
+  "tel": [
+   "tel:+13362039039"
+  ],
+  "sitemap": "https://www.hawriverdental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "a967904eafa3cb5a92485910f1471d1b",
+    "type": "A",
+    "name": "hawriverdental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "6a997f8e97c59a542c529717f7e07541",
+    "type": "CNAME",
+    "name": "www.hawriverdental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "hwy6dentistry.com",
+  "problems": [],
+  "worker": "hwy6dentistry-com",
+  "zone": "2d9ceadceefda7c6ad009a581c4805ce",
+  "deploy": "2026-12-03T19:41 judith.sequen@dentalmarketing.com",
+  "canonical": "www.hwy6dentistry.com",
+  "title": "Welcome to Hwy6 Dentistry | Houston, TX",
+  "tel": [
+   "tel:+12812475938"
+  ],
+  "sitemap": "https://www.hwy6dentistry.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "1e8877d30ee8f13a936d7740a983c679",
+    "type": "A",
+    "name": "hwy6dentistry.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "434c82ad2127eacd7e30d405fd7c8066",
+    "type": "CNAME",
+    "name": "www.hwy6dentistry.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.hwy6dentistry.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "lakesidedentalgso.com",
+  "problems": [],
+  "worker": "lakesidedentalgso-com",
+  "zone": "93a48e9f70650986bf07b8b4bfe4785e",
+  "deploy": "2026-12-17T14:18 judith.sequen@dentalmarketing.com",
+  "canonical": "www.lakesidedentalgso.com",
+  "title": "Lakeside Dental | Trusted Family &amp; Cosmetic Dentistry in Greensboro, NC",
+  "tel": [
+   "tel:+13368919755"
+  ],
+  "sitemap": "https://www.lakesidedentalgso.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "2b7f59362ae986fb4a66a20d41d8c4eb",
+    "type": "A",
+    "name": "lakesidedentalgso.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "aedff48aee2b697edec9409567f3c70c",
+    "type": "CNAME",
+    "name": "www.lakesidedentalgso.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "mariettaroswelldentist.com",
+  "problems": [
+   "worker missing"
+  ],
+  "worker": "mariettaroswelldentist-com",
+  "zone": "f1d35b80987aa1298b6b176a801079bd"
+ },
+ {
+  "domain": "mayflowerdentalcare.com",
+  "problems": [],
+  "worker": "mayflowerdentalcare-com",
+  "zone": "6d786be429a50d6e4e292747029ce317",
+  "deploy": "2026-12-03T19:41 judith.sequen@dentalmarketing.com",
+  "canonical": "www.mayflowerdentalcare.com",
+  "title": "Dentist in Midland, TX | Mayflower Dental Care",
+  "tel": [
+   "tel:+14322170241"
+  ],
+  "sitemap": "https://www.mayflowerdentalcare.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "596fbd3be052d7aa67ce93aec9b09d33",
+    "type": "A",
+    "name": "mayflowerdentalcare.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "d522247a201314dd939b412422053755",
+    "type": "CNAME",
+    "name": "www.mayflowerdentalcare.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "monarchdentalstudio.com",
+  "problems": [],
+  "worker": "monarchdentalstudio-com",
+  "zone": "4e2833d15f279225f20ee4a069429dda",
+  "deploy": "2026-12-14T20:43 judith.sequen@dentalmarketing.com",
+  "canonical": "www.monarchdentalstudio.com",
+  "title": "Trusted Dentist in Chicago, IL | Monarch Dental Studio",
+  "tel": [
+   "tel:+18723167885"
+  ],
+  "sitemap": "https://www.monarchdentalstudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "199a929c72689fc216732aed710fb302",
+    "type": "A",
+    "name": "monarchdentalstudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "74e4862f02e98f5d12029f5357124e1a",
+    "type": "CNAME",
+    "name": "www.monarchdentalstudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "mountaingrovedental.com",
+  "problems": [],
+  "worker": "mountaingrovedental-com",
+  "zone": "02a85473948974b81953bf28cb1b217a",
+  "deploy": "2026-12-17T14:18 judith.sequen@dentalmarketing.com",
+  "canonical": "www.mountaingrovedental.com",
+  "title": "Dentist in Monticello, NY | Mountain Grove Dental",
+  "tel": [
+   "tel:+18452951575"
+  ],
+  "sitemap": "https://www.mountaingrovedental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "ed33f0226232e76308bc0faae69795ab",
+    "type": "A",
+    "name": "mountaingrovedental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "1ed3158f7b227b15faf50858659163a4",
+    "type": "CNAME",
+    "name": "www.mountaingrovedental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ }
+]

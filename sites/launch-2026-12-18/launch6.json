@@ -1,0 +1,50 @@
+[
+ {
+  "domain": "hawriverdental.com",
+  "snapshot": [
+   "A hawriverdental.com 198.202.211.1 proxied=False",
+   "CNAME www.hawriverdental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "hwy6dentistry.com",
+  "snapshot": [
+   "A hwy6dentistry.com 198.202.211.1 proxied=False",
+   "CNAME www.hwy6dentistry.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "lakesidedentalgso.com",
+  "snapshot": [
+   "A lakesidedentalgso.com 198.202.211.1 proxied=False",
+   "CNAME www.lakesidedentalgso.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "mayflowerdentalcare.com",
+  "snapshot": [
+   "A mayflowerdentalcare.com 198.202.211.1 proxied=False",
+   "CNAME www.mayflowerdentalcare.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "monarchdentalstudio.com",
+  "snapshot": [
+   "A monarchdentalstudio.com 198.202.211.1 proxied=False",
+   "CNAME www.monarchdentalstudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "mountaingrovedental.com",
+  "snapshot": [
+   "A mountaingrovedental.com 198.202.211.1 proxied=False",
+   "CNAME www.mountaingrovedental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]
