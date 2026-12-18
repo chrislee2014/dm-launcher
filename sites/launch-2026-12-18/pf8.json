@@ -1,0 +1,333 @@
+[
+ {
+  "domain": "eastvalleydentistryaz.com",
+  "problems": [],
+  "worker": "eastvalleydentistryaz-com",
+  "zone": "4de27076517e609edcd444f301342e8e",
+  "deploy": "2026-12-14T20:43 judith.sequen@dentalmarketing.com",
+  "canonical": "www.eastvalleydentistryaz.com",
+  "title": "East Valley Dentistry | Your Trusted Dentist in Mesa, AZ",
+  "tel": [
+   "tel:+14805429686"
+  ],
+  "sitemap": "https://www.eastvalleydentistryaz.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "89393516d56ca705c0ab7686dd579295",
+    "type": "A",
+    "name": "eastvalleydentistryaz.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "021320b97bc5a1b34a438ce9838e6b10",
+    "type": "CNAME",
+    "name": "www.eastvalleydentistryaz.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.eastvalleydentistryaz.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "mountzionperiodontics.com",
+  "problems": [],
+  "worker": "mountzionperiodontics-com",
+  "zone": "211399975d5b4bc9802a7d7a6282ca80",
+  "deploy": "2026-12-17T14:20 judith.sequen@dentalmarketing.com",
+  "canonical": "www.mountzionperiodontics.com",
+  "title": "Periodontist in Mt. Zion, IL | Mount Zion Periodontics",
+  "tel": [
+   "tel:+12175686137"
+  ],
+  "sitemap": "https://www.mountzionperiodontics.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "0172fe330406cfb51972aac54d407c8f",
+    "type": "A",
+    "name": "mountzionperiodontics.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "e085cebad2d4253b2ee840eb48a03a85",
+    "type": "CNAME",
+    "name": "www.mountzionperiodontics.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "a-zdentalartstudio.com",
+  "problems": [],
+  "worker": "a-zdentalartstudio-com",
+  "zone": "478121eb1e38cc5d2cd7b01261793d44",
+  "deploy": "2026-12-03T16:42 judith.sequen@dentalmarketing.com",
+  "canonical": "www.a-zdentalartstudio.com",
+  "title": "A-Z Dental Art Studio: Premier Dental Care in Glen Allen, VA",
+  "tel": [
+   "tel:(804)767-2507",
+   "tel:+18044128651"
+  ],
+  "sitemap": "https://www.a-zdentalartstudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "86c55607687d60c8cd2a3e1cc8da1487",
+    "type": "A",
+    "name": "a-zdentalartstudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "ed463fe71da757ccd0939ec71b18c504",
+    "type": "CNAME",
+    "name": "www.a-zdentalartstudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "rockvilledentalsuite.com",
+  "problems": [],
+  "worker": "rockvilledentalsuite-com",
+  "zone": "82dca312dc31eed9c33c87adc959ff98",
+  "deploy": "2026-12-17T14:20 judith.sequen@dentalmarketing.com",
+  "canonical": "www.rockvilledentalsuite.com",
+  "title": "Rockville Dental Suite | Top Dentist in Rockville, MD",
+  "tel": [
+   "tel:+13018957458"
+  ],
+  "sitemap": "https://www.rockvilledentalsuite.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "c6f164a14cc9c350adff7e434255fc04",
+    "type": "A",
+    "name": "rockvilledentalsuite.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "294628c965c9f9f1787504d31e55abb6",
+    "type": "CNAME",
+    "name": "www.rockvilledentalsuite.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "zaragozafamilydental.com",
+  "problems": [],
+  "worker": "zaragozafamilydental-com",
+  "zone": "8765d1b68aa311e737ea8086d324b936",
+  "deploy": "2026-12-02T15:16 judith.sequen@dentalmarketing.com",
+  "canonical": "www.zaragozafamilydental.com",
+  "title": "Zaragoza Family Dental | Trusted Dentistry in El Paso, TX",
+  "tel": [
+   "tel:+19152055298"
+  ],
+  "sitemap": "https://www.zaragozafamilydental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "5145c8f3b5fff252cfa145419eba6eec",
+    "type": "A",
+    "name": "zaragozafamilydental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "42c898e54d459ce38329be464380a10e",
+    "type": "CNAME",
+    "name": "www.zaragozafamilydental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "walterborofamilydentistry.com",
+  "problems": [],
+  "worker": "walterborofamilydentistry-com",
+  "zone": "2d7240f9aefbc6d6574b2418fede7742",
+  "deploy": "2026-12-17T14:19 judith.sequen@dentalmarketing.com",
+  "canonical": "www.walterborofamilydentistry.com",
+  "title": "Walterboro Family Dentistry | Top Dental Care in Walterboro, SC",
+  "tel": [
+   "tel:+18434744463"
+  ],
+  "sitemap": "https://www.walterborofamilydentistry.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "dd596a34757cbbab661bce0e3f0755a9",
+    "type": "A",
+    "name": "walterborofamilydentistry.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "310ec4dd0f67c9221a60575a3433d934",
+    "type": "CNAME",
+    "name": "www.walterborofamilydentistry.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "youngsvillesmiles.com",
+  "problems": [],
+  "worker": "youngsvillesmiles-com",
+  "zone": "8f0c9e2ecd49eeb1cf2cdaff0cb68ca4",
+  "deploy": "2026-12-02T15:17 judith.sequen@dentalmarketing.com",
+  "canonical": "www.youngsvillesmiles.com",
+  "title": "Youngsville Smiles | Family Dentist in Youngsville, NC",
+  "tel": [
+   "tel:+19843606965"
+  ],
+  "sitemap": "https://www.youngsvillesmiles.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "567356871037880c694a673b42d81c20",
+    "type": "A",
+    "name": "youngsvillesmiles.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "1bba6a4c470254274fa2a9f30fc50c43",
+    "type": "CNAME",
+    "name": "www.youngsvillesmiles.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "drbeckford.com",
+  "problems": [],
+  "worker": "drbeckford-com",
+  "zone": "a0e2dd71bc1377a4a81a88e61d38f878",
+  "deploy": "2026-12-18T15:16 judith.sequen@dentalmarketing.com",
+  "canonical": "www.drbeckford.com",
+  "title": "Dr. Yvonne E. Beckford, DDS | Trusted Dentist in Tucker, GA",
+  "tel": [
+   "tel:+14702871957"
+  ],
+  "sitemap": "https://www.drbeckford.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "27bd1abe33a3b9e6e2c7a25e02b60841",
+    "type": "A",
+    "name": "drbeckford.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "990875159f6f19f25b1a37ccc1520de8",
+    "type": "CNAME",
+    "name": "www.drbeckford.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]

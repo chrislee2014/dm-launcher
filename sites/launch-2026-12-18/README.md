@@ -50,3 +50,15 @@ redirect lives outside our account.
 - Judith reported the buildout done. Preflight OK (pf7.json), phones match (443-830-3486), launched (launch7.json).
 - Verified: www 200 without x-wf headers after ~1 min, apex 301 to www. visit. CNAME left on Webflow.
 - Sheet row 69: P/Q = Yes, note appended (broker execution 76719).
+
+## Afternoon sweep: zones Ignacio switched
+
+Account scan found 7 zones activated this afternoon (no Worker domains yet) plus drbeckford (held this morning, production build since deployed), and 5 pending zones whose public NS already matched (activation_check flipped them in ~2 min).
+
+- Launched (pf8/launch8): eastvalleydentistryaz, mountzionperiodontics, a-zdentalartstudio, rockvilledentalsuite, zaragozafamilydental, walterborofamilydentistry, youngsvillesmiles, drbeckford.
+- Launched (pf9/launch9): simplysmiledentalstudio, simpsonsmilestudio, toothandtox, woodwayfamilydental.
+- All verified: www 200 without x-wf headers, apex 301 to www, tel: numbers identical to the old sites.
+- HOLD cuspsmiles.com: zone active, still on Webflow (no outage). No Worker; build is on Pages, needs the manual cutover.
+- Sheet: P/Q = Yes + note on every row (all_rows covers the Zaragoza/Youngsville/Simpson duplicates); Cusp P only. Read-back confirmed.
+- No registrar exports were checked for these 13; zones were compared against public DNS when created on 12-17.
+- Still pending, NS not switched: rvcdentalsuite, myhillcrestdental, familydentalcarealliston, drkevinherring, universaldentaltx, elpasooms, pineavenuesmiles, mccauleydental, robinwoodsmiles (SaaS by design).

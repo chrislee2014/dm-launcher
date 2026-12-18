@@ -1,0 +1,66 @@
+[
+ {
+  "domain": "eastvalleydentistryaz.com",
+  "snapshot": [
+   "A eastvalleydentistryaz.com 198.202.211.1 proxied=False",
+   "CNAME www.eastvalleydentistryaz.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "mountzionperiodontics.com",
+  "snapshot": [
+   "A mountzionperiodontics.com 198.202.211.1 proxied=False",
+   "CNAME www.mountzionperiodontics.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "a-zdentalartstudio.com",
+  "snapshot": [
+   "A a-zdentalartstudio.com 198.202.211.1 proxied=False",
+   "CNAME www.a-zdentalartstudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "rockvilledentalsuite.com",
+  "snapshot": [
+   "A rockvilledentalsuite.com 198.202.211.1 proxied=False",
+   "CNAME www.rockvilledentalsuite.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "zaragozafamilydental.com",
+  "snapshot": [
+   "A zaragozafamilydental.com 198.202.211.1 proxied=False",
+   "CNAME www.zaragozafamilydental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "walterborofamilydentistry.com",
+  "snapshot": [
+   "A walterborofamilydentistry.com 198.202.211.1 proxied=False",
+   "CNAME www.walterborofamilydentistry.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "youngsvillesmiles.com",
+  "snapshot": [
+   "A youngsvillesmiles.com 198.202.211.1 proxied=False",
+   "CNAME www.youngsvillesmiles.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "drbeckford.com",
+  "snapshot": [
+   "A drbeckford.com 198.202.211.1 proxied=False",
+   "CNAME www.drbeckford.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]

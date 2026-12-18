@@ -1,0 +1,34 @@
+[
+ {
+  "domain": "simplysmiledentalstudio.com",
+  "snapshot": [
+   "A simplysmiledentalstudio.com 198.202.211.1 proxied=False",
+   "CNAME www.simplysmiledentalstudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "simpsonsmilestudio.com",
+  "snapshot": [
+   "A simpsonsmilestudio.com 198.202.211.1 proxied=False",
+   "CNAME www.simpsonsmilestudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "toothandtox.com",
+  "snapshot": [
+   "A toothandtox.com 198.202.211.1 proxied=False",
+   "CNAME www.toothandtox.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "woodwayfamilydental.com",
+  "snapshot": [
+   "A woodwayfamilydental.com 198.202.211.1 proxied=False",
+   "CNAME www.woodwayfamilydental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]

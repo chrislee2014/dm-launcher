@@ -1,0 +1,174 @@
+[
+ {
+  "domain": "simplysmiledentalstudio.com",
+  "problems": [],
+  "worker": "simplysmiledentalstudio-com",
+  "zone": "66dd46afe23105f84014a50bec8b5616",
+  "deploy": "2026-12-03T19:41 judith.sequen@dentalmarketing.com",
+  "canonical": "www.simplysmiledentalstudio.com",
+  "title": "Dentist in Katy, TX | Simply Smile Dental Studio",
+  "tel": [
+   "tel:+13462959893"
+  ],
+  "sitemap": "https://www.simplysmiledentalstudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "c54983f3f19d7cd39d7c69e5bc1c67c7",
+    "type": "A",
+    "name": "simplysmiledentalstudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "2d0e8ec735e802274f522aaaabb14234",
+    "type": "CNAME",
+    "name": "www.simplysmiledentalstudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "simpsonsmilestudio.com",
+  "problems": [],
+  "worker": "simpsonsmilestudio-com",
+  "zone": "0a7f4836b4937ebadb2ce2180453d2c9",
+  "deploy": "2026-12-02T15:15 judith.sequen@dentalmarketing.com",
+  "canonical": "www.simpsonsmilestudio.com",
+  "title": "Simpson Smile Studio | Gentle, Modern Dentistry in Atlanta, GA",
+  "tel": [
+   "tel:+14702752989"
+  ],
+  "sitemap": "https://www.simpsonsmilestudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "ac2dbeed8de5e49c3fd8cb1893c869a1",
+    "type": "A",
+    "name": "simpsonsmilestudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "ee90246b4081b74bdd715d485967bf15",
+    "type": "CNAME",
+    "name": "www.simpsonsmilestudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "toothandtox.com",
+  "problems": [],
+  "worker": "toothandtox-com",
+  "zone": "4d093c0a0f4f253a2fbe2e1ae581377f",
+  "deploy": "2026-12-03T19:42 judith.sequen@dentalmarketing.com",
+  "canonical": "www.toothandtox.com",
+  "title": "Tooth and Tox | Premier Dental &amp; Wellness Center in Acworth, GA",
+  "tel": [
+   "tel:+14705929237"
+  ],
+  "sitemap": "https://www.toothandtox.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "dc3acec6d91e65ad08807c325437f7f1",
+    "type": "A",
+    "name": "toothandtox.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "63c34566efd849e36c87a32c3759397a",
+    "type": "CNAME",
+    "name": "www.toothandtox.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "woodwayfamilydental.com",
+  "problems": [],
+  "worker": "woodwayfamilydental-com",
+  "zone": "e553de327bc944e34c81c8df8cf37fd3",
+  "deploy": "2026-12-14T20:42 judith.sequen@dentalmarketing.com",
+  "canonical": "www.woodwayfamilydental.com",
+  "title": "Family Dentist in Woodway, Texas | Dental Practice (Free Consultations)",
+  "tel": [
+   "tel:+12542756066"
+  ],
+  "sitemap": "https://www.woodwayfamilydental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "6de4edf2f2828b9d9596a566ab4e1c77",
+    "type": "A",
+    "name": "woodwayfamilydental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "56e0853c3f64ad32d9f73cb4f2e58554",
+    "type": "CNAME",
+    "name": "www.woodwayfamilydental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "cuspsmiles.com",
+  "problems": [
+   "worker missing"
+  ],
+  "worker": "cuspsmiles-com",
+  "zone": "855ca69129d581ba881d4ef759255e38"
+ }
+]
