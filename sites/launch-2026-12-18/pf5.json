@@ -1,0 +1,125 @@
+[
+ {
+  "domain": "essential-dental.com",
+  "problems": [],
+  "worker": "essential-dental-com",
+  "zone": "e98f77f1ec6e229788553a072cd29cbf",
+  "deploy": "2026-12-03T19:40 judith.sequen@dentalmarketing.com",
+  "canonical": "www.essential-dental.com",
+  "title": "Essential Dental Manor, TX | Trusted Family &amp; Cosmetic Dentistry",
+  "tel": [
+   "tel:+17373025808"
+  ],
+  "sitemap": "https://www.essential-dental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "6e1b94d5c3ff2baf5a474f76c1600b7d",
+    "type": "A",
+    "name": "essential-dental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "5f70748591fe48f0ebc2bae292d89e66",
+    "type": "CNAME",
+    "name": "www.essential-dental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "fame-dental.com",
+  "problems": [],
+  "worker": "fame-dental-com",
+  "zone": "195443a327592bb9fd8979020dca2956",
+  "deploy": "2026-12-17T14:21 judith.sequen@dentalmarketing.com",
+  "canonical": "www.fame-dental.com",
+  "title": "Comprehensive Dental Care in Frisco, TX 75036 | Fame Dental",
+  "tel": [
+   "tel:+14692751054"
+  ],
+  "sitemap": "https://www.fame-dental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "052f263c99d7ee117cb3f395ebf82943",
+    "type": "A",
+    "name": "fame-dental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "45d01f902baa000170a09f00d174f1bc",
+    "type": "CNAME",
+    "name": "www.fame-dental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "fultondentists.com",
+  "problems": [],
+  "worker": "fultondentists-com",
+  "zone": "8607b6e83ea9f269319eedb95d1286e8",
+  "deploy": "2026-12-03T16:42 judith.sequen@dentalmarketing.com",
+  "canonical": "www.fultondentists.com",
+  "title": "Dentist in Houston, TX | Fulton Dental Associates",
+  "tel": [
+   "tel:+18326647790"
+  ],
+  "sitemap": "https://www.fultondentists.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "75fef549c991d90c65d8737bc8b47238",
+    "type": "A",
+    "name": "fultondentists.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "9f29bc378b1ca577a023c35d3b74aba9",
+    "type": "CNAME",
+    "name": "www.fultondentists.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ }
+]

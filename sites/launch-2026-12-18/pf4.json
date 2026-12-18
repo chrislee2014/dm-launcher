@@ -1,0 +1,297 @@
+[
+ {
+  "domain": "almedadentalhtx.com",
+  "problems": [],
+  "worker": "almedadentalhtx-com",
+  "zone": "e69dbe80f18e2b1efe4a22ec58265762",
+  "deploy": "2026-12-17T14:21 judith.sequen@dentalmarketing.com",
+  "canonical": "www.almedadentalhtx.com",
+  "title": "Your Trusted Dental Partner in Houston | Almeda Dental Family Services",
+  "tel": [
+   "tel:+18324080143",
+   "tel:+18325214690"
+  ],
+  "sitemap": "https://www.almedadentalhtx.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "0c036b2211d9e4e9b101ffc31bb72956",
+    "type": "A",
+    "name": "almedadentalhtx.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "898519cd9d79f1aa8cd9c36cc6f6b1d5",
+    "type": "CNAME",
+    "name": "www.almedadentalhtx.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.almedadentalhtx.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 2,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "betterlifefd.com",
+  "problems": [],
+  "worker": "betterlifefd-com",
+  "zone": "0b5b875aef7aac210b5c347dfda489e7",
+  "deploy": "2026-12-14T20:42 judith.sequen@dentalmarketing.com",
+  "canonical": "www.betterlifefd.com",
+  "title": "Better Life Family Dentistry | Top quality dentist in Bristow, VA",
+  "tel": [
+   "tel:+17035969290"
+  ],
+  "sitemap": "https://www.betterlifefd.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "45cda27f2b8012ad31d9908497795f1a",
+    "type": "A",
+    "name": "betterlifefd.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "0c0c9a21ba4b360a2e298993b34d2898",
+    "type": "CNAME",
+    "name": "www.betterlifefd.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.betterlifefd.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "carbonvalleydentalco.com",
+  "problems": [],
+  "worker": "carbonvalleydentalco-com",
+  "zone": "0ae21e28b71cb737cd5e0689103497e2",
+  "deploy": "2026-12-02T15:15 judith.sequen@dentalmarketing.com",
+  "canonical": "www.carbonvalleydentalco.com",
+  "title": "Family &amp; Cosmetic Dentist in Firestone, CO | Carbon Valley Dental Co.",
+  "tel": [
+   "tel:+17207405893"
+  ],
+  "sitemap": "https://www.carbonvalleydentalco.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "60357343d14960f23437698fb0c9602a",
+    "type": "A",
+    "name": "carbonvalleydentalco.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "229a67374665180c20f283669d0b50e2",
+    "type": "CNAME",
+    "name": "www.carbonvalleydentalco.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "citydentallimerick.com",
+  "problems": [],
+  "worker": "citydentallimerick-com",
+  "zone": "4ce80ee0ae88218dc52d14286dad9d2c",
+  "deploy": "2026-12-17T14:21 judith.sequen@dentalmarketing.com",
+  "canonical": "www.citydentallimerick.com",
+  "title": "City Dental Limerick | Dentist in Limerick, PA",
+  "tel": [
+   "tel:+14847680424",
+   "tel:+14849843933"
+  ],
+  "sitemap": "https://www.citydentallimerick.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "7a79563731a4a29be0f4495957907042",
+    "type": "A",
+    "name": "citydentallimerick.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "64fd23927bb34199b10353e48cdc331f",
+    "type": "CNAME",
+    "name": "www.citydentallimerick.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "creativesmilesvancouver.com",
+  "problems": [],
+  "worker": "creativesmilesvancouver-com",
+  "zone": "132c4cddd4a61f3cccb1fa130191c29a",
+  "deploy": "2026-12-03T19:40 judith.sequen@dentalmarketing.com",
+  "canonical": "www.creativesmilesvancouver.com",
+  "title": "Dentist in Vancouver, WA | Gentle, Modern Care at Creative Smiles",
+  "tel": [
+   "tel:+13609269347"
+  ],
+  "sitemap": "https://www.creativesmilesvancouver.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "739d4cb134bed0599381660038f5fb0a",
+    "type": "A",
+    "name": "creativesmilesvancouver.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "4ae8c2b163de2b0fa3cae87d6605d827",
+    "type": "CNAME",
+    "name": "www.creativesmilesvancouver.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.creativesmilesvancouver.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "dazzledentaltx.com",
+  "problems": [],
+  "worker": "dazzledentaltx-com",
+  "zone": "80568306955c7942d1e51b8581c19bb2",
+  "deploy": "2026-12-03T19:40 judith.sequen@dentalmarketing.com",
+  "canonical": "www.dazzledentaltx.com",
+  "title": "Trusted Dentist in Austin, TX | Dazzle Dental",
+  "tel": [
+   "tel:+15126416220"
+  ],
+  "sitemap": "https://www.dazzledentaltx.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "1e8e06b18e5038c17a1820d7ed7d0ad2",
+    "type": "A",
+    "name": "dazzledentaltx.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "f3aaaa933115a22fae502115906282c8",
+    "type": "CNAME",
+    "name": "www.dazzledentaltx.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "dyersunnysmiles.com",
+  "problems": [],
+  "worker": "dyersunnysmiles-com",
+  "zone": "ef7925114520a9f39043d2690c8cd8da",
+  "deploy": "2026-12-03T16:41 judith.sequen@dentalmarketing.com",
+  "canonical": "www.dyersunnysmiles.com",
+  "title": "Sunny Smiles | Trusted Family Dentist in El Paso, TX",
+  "tel": [
+   "tel:+19152866780"
+  ],
+  "sitemap": "https://www.dyersunnysmiles.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "33d0d5d83f269985fd232b307636740f",
+    "type": "A",
+    "name": "dyersunnysmiles.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "62659cf187af6123165e779d151f65a6",
+    "type": "CNAME",
+    "name": "www.dyersunnysmiles.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ }
+]

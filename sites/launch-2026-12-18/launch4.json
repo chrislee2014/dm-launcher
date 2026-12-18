@@ -1,0 +1,58 @@
+[
+ {
+  "domain": "almedadentalhtx.com",
+  "snapshot": [
+   "A almedadentalhtx.com 198.202.211.1 proxied=False",
+   "CNAME www.almedadentalhtx.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "betterlifefd.com",
+  "snapshot": [
+   "A betterlifefd.com 198.202.211.1 proxied=False",
+   "CNAME www.betterlifefd.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "carbonvalleydentalco.com",
+  "snapshot": [
+   "A carbonvalleydentalco.com 198.202.211.1 proxied=False",
+   "CNAME www.carbonvalleydentalco.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "citydentallimerick.com",
+  "snapshot": [
+   "A citydentallimerick.com 198.202.211.1 proxied=False",
+   "CNAME www.citydentallimerick.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "creativesmilesvancouver.com",
+  "snapshot": [
+   "A creativesmilesvancouver.com 198.202.211.1 proxied=False",
+   "CNAME www.creativesmilesvancouver.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "dazzledentaltx.com",
+  "snapshot": [
+   "A dazzledentaltx.com 198.202.211.1 proxied=False",
+   "CNAME www.dazzledentaltx.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "dyersunnysmiles.com",
+  "snapshot": [
+   "A dyersunnysmiles.com 198.202.211.1 proxied=False",
+   "CNAME www.dyersunnysmiles.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]

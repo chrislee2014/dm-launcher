@@ -1,0 +1,26 @@
+[
+ {
+  "domain": "essential-dental.com",
+  "snapshot": [
+   "A essential-dental.com 198.202.211.1 proxied=False",
+   "CNAME www.essential-dental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "fame-dental.com",
+  "snapshot": [
+   "A fame-dental.com 198.202.211.1 proxied=False",
+   "CNAME www.fame-dental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "fultondentists.com",
+  "snapshot": [
+   "A fultondentists.com 198.202.211.1 proxied=False",
+   "CNAME www.fultondentists.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]
