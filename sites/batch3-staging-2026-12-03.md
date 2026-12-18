@@ -47,3 +47,10 @@ within a couple of weeks or re-check they still exist before switching.
 4. Claude / daily check: launch once the zone is active and production passes preflight. visit. records on
    McCauley, Creative Smiles, Hwy6 stay on Webflow until Judith repoints them (Redirect Pizza).
 
+
+## 2026-12-18: creativesmilesvancouver.com checked against the GoDaddy export
+The export had 10 records that the scan and the public-DNS check both missed, all added DNS only
+(comment "restored from GoDaddy export 2026-12-18"): 6 Amazon SES DKIM CNAMEs (random selector names,
+used by Archy), the archy-email-service MX + SPF TXT, a Squarespace verify CNAME, and _webflow.visit TXT.
+Lesson: random-named records only show up in a registrar export, so request one for every domain
+whose email goes through a third-party sender.
