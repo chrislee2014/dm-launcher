@@ -9,7 +9,7 @@ this file, RUNBOOK.md, PITFALLS.md and sites/ are what carry over.
 | What | How |
 |---|---|
 | Work list | "Webflow to Astro Migration - Control Sheet", tab **Roxy - Batches** (sheet `1FgGnVN1N7Rq07gR9XE3qPobIdyp6yAnS9Fa7wdL4hNU`) |
-| Read / write the sheet | n8n **Broker: Migration Sheet (Roxy - Batches)** (`s6Rza5KbcVdiBOp1`): `{action:"read"}`; `{action:"update", domain, launched:"Yes", note}` writes only "Site Launched (Chris)" and "Launch Notes (Chris)" (found by header name, currently Q and R; inserting columns is safe), note appended. It refuses (409) if a domain appears on more than one row; report that instead of working around it. Uses n8n credential "Alfred Google Drive" (Alfred has edit access). Call with the n8n MCP `execute_workflow`, executionMode `production`, trigger `Broker Webhook`, `webhookData: {method:"POST", body:{...}}` |
+| Read / write the sheet | n8n **Broker: Migration Sheet (Roxy - Batches)** (`s6Rza5KbcVdiBOp1`): `{action:"read"}`; `{action:"update", domain, dns_switched?:"Yes", launched?:"Yes", note?, row?, all_rows?}` writes only "DNS Switched (Nacho)", "Site Launched (Chris)" and "Launch Notes (Chris)" (found by header name, currently P, Q and R; inserting columns is safe), and only the cells sent; note appended. A domain on several rows is refused (409) unless you pass `row` (one of them) or `all_rows:true` (all of them); for a launch, use `all_rows:true` so the duplicate rows agree. Uses n8n credential "Alfred Google Drive" (Alfred has edit access). Call with the n8n MCP `execute_workflow`, executionMode `production`, trigger `Broker Webhook`, `webhookData: {method:"POST", body:{...}}` |
 | DNS, Workers, WAF | Cloudflare API MCP, account Dental Marketing. **Fallback** if the MCP fails to connect (happened on the 2026-11-12 test run): the REST API with curl, `Authorization: Bearer $CLOUDFLARE_API_TOKEN`, account `$CLOUDFLARE_ACCOUNT_ID` (set in the task's environment; confirmed it reads zones, DNS, Workers, custom domains, rulesets, bot settings; write access unconfirmed). Never print the token. |
 | Alias lookup | HubSpot CRM API with curl, read-only: `POST https://api.hubapi.com/crm/v3/objects/companies/search` with `Authorization: Bearer $HUBSPOT_API_TOKEN` (env var on the task's environment; never print it), filter `domain EQ <domain>`, properties `name,domain,website,hs_additional_domains` |
 | Messages | Slack MCP (posts as **Alfred**). Channel `C0CG9QQ9MTN` (Chris, Roxy, Ignacio) |
@@ -61,7 +61,7 @@ this file, RUNBOOK.md, PITFALLS.md and sites/ are what carry over.
      Coming Soon on): **DM Judith** with exactly what's wrong and what to fix.
    - Anything else (zone not active, WAF/Bot rules, unexpected records): post in
      the channel tagging **Chris**, and tag Roxy/Ignacio if it's their step.
-   - Broker `update` with a dated note only (no `launched`).
+   - Broker `update` with a dated note only (no `launched`), `all_rows:true`.
 5. **Clean:** before deleting anything, prove you can write: re-save the apex
    record unchanged (`PATCH` with its current content, proxied and ttl). If that
    fails (no MCP and the token is read-only), do not launch: tag Chris in the
@@ -70,7 +70,7 @@ this file, RUNBOOK.md, PITFALLS.md and sites/ are what carry over.
    apex as Worker custom domains, verify apex/www redirect to canonical, Worker
    title on canonical, certs active, MX unchanged; retry verification for ~3 min,
    PITFALLS #3).
-   - **Verified:** broker `update` launched=Yes + note; post in channel that it's
+   - **Verified:** broker `update` dns_switched=Yes, launched=Yes, all_rows=true + note; post in channel that it's
      live; DM Judith to run her post-launch checks and handle Webflow.
    - **Aliases after a verified launch:** if the alias zone is active in our
      account and its apex/www are only the Webflow pair, redirect it the way
@@ -112,5 +112,5 @@ this file, RUNBOOK.md, PITFALLS.md and sites/ are what carry over.
 
 - Disable WAF rules, Bot Fight Mode or other security settings: ask Chris.
 - Touch promo/visit/mail or other non-web records.
-- Write any column except P and Q.
+- Write any column except "DNS Switched (Nacho)", "Site Launched (Chris)" and "Launch Notes (Chris)".
 - Cancel Webflow or delete `_webflow` TXT (Judith's step after her checks).
