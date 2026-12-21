@@ -10,3 +10,8 @@
   - When the redesign ships as a standard Worker: re-point both custom domains and delete the redirect rule (the Worker handles it).
   - Sheet updated (row 76, execution 78575).
 - visit. subdomains (Almeda, Better Life, Creative Smiles, Hwy6, Columbia, East Valley): already AAAA 100:: proxied + zone redirect rules to www (path kept), set up by someone else before today. No change needed.
+
+## Afternoon check
+- No new zone activations since 12-18. 8 zones still pending, none with matching NS: drkevinherring, elpasooms, familydentalcarealliston, mccauleydental, myhillcrestdental, pineavenuesmiles, rvcdentalsuite, universaldentaltx (robinwoodsmiles stays pending by design).
+- Ignacio set GoDaddy forwarding: jonesdentistryfl.com -> www.fruitlandparkdentistry.com, elitedentistrytx.com -> www.kronadentistry.com. Verified apex/www on http and https: one 301 hop to the homepage. Deep paths (e.g. /about) 404 at GoDaddy (forwarding without path).
+- Still on Webflow, unchanged since the 11-18 sweep, not in the migration sheet, no Workers: iliosdentaire, lucerodental, peppermintdentalvancouver, shinedentalva.
