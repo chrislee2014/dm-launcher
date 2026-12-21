@@ -1,0 +1,51 @@
+[
+ {
+  "domain": "cuspsmiles.com",
+  "problems": [],
+  "worker": "cuspsmiles-com",
+  "zone": "855ca69129d581ba881d4ef759255e38",
+  "deploy": "2026-12-18T22:39 judith.sequen@dentalmarketing.com",
+  "canonical": "www.cuspsmiles.com",
+  "title": "Cosmetic Dentist in Round Rock, TX | Cusp Tooth Co.",
+  "tel": [
+   "tel:+15129483449"
+  ],
+  "sitemap": "https://www.cuspsmiles.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "954f0adddfb9f7dc432163b3ede9c37f",
+    "type": "A",
+    "name": "cuspsmiles.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "f9e7f4ca3520d8ee316f31f98bcbfd73",
+    "type": "CNAME",
+    "name": "www.cuspsmiles.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "mariettaroswelldentist.com",
+  "problems": [
+   "worker missing"
+  ],
+  "worker": "mariettaroswelldentist-com",
+  "zone": "f1d35b80987aa1298b6b176a801079bd"
+ }
+]

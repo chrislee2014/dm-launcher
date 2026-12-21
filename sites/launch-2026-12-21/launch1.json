@@ -1,0 +1,10 @@
+[
+ {
+  "domain": "cuspsmiles.com",
+  "snapshot": [
+   "A cuspsmiles.com 198.202.211.1 proxied=False",
+   "CNAME www.cuspsmiles.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]
