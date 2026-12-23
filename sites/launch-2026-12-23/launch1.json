@@ -1,0 +1,10 @@
+[
+ {
+  "domain": "souderton-dental.com",
+  "snapshot": [
+   "A souderton-dental.com 198.202.211.1 proxied=False",
+   "CNAME www.souderton-dental.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]

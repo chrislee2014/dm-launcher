@@ -1,0 +1,43 @@
+[
+ {
+  "domain": "souderton-dental.com",
+  "problems": [],
+  "worker": "souderton-dental-com",
+  "zone": "832cb586c64dcc20ac0743978133b432",
+  "deploy": "2026-12-19T00:33 judith.sequen@dentalmarketing.com",
+  "canonical": "www.souderton-dental.com",
+  "title": "Souderton Dental Associates| Family &amp; Cosmetic Dentist in Souderton, PA",
+  "tel": [
+   "tel:+12154841300"
+  ],
+  "sitemap": "https://www.souderton-dental.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "70f25752bd47f434cb898b1e8652ff9a",
+    "type": "A",
+    "name": "souderton-dental.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "9d54f6ab380667bbbecb3700f47706d1",
+    "type": "CNAME",
+    "name": "www.souderton-dental.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]
