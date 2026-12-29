@@ -11,3 +11,8 @@
 - Zone e65184fa776b5fa519420cbc230876f9 created (cash/tia), records copied from the eNom host records = public DNS: 2 Webflow A (75.2.70.75, 99.83.190.102), www CNAME proxy-ssl.webflow.com, google-site-verification TXT, 5 Google MX. All DNS only. No DNSSEC.
 - Chris switching NS at eNom.
 - No Worker for this domain. HTTPS on it already fails before the switch (TLS internal error from Webflow: no certificate), so it is effectively down today. The practice's live site is www.sunridgeteeth.com (Worker sunridgeteeth-com, same title and phone 505-375-6175). Likely an alias to 301 there; awaiting confirmation.
+
+## 2026-12-29: bloomingsmileschicago.com zone
+- Zone 1f495d4435a8326d9dc677a6d62e677c created (cash/tia). Records copied from Roxy's Moniker export, which matched public DNS exactly: A @ 198.202.211.1, www + visit CNAME cdn.webflow.com, 6 MX (Google + mx-verification 15), SPF (google + paubox), google-site-verification, paubox._domainkey DKIM (2-string TXT). All DNS only. No DNSSEC.
+- Worker bloomingsmileschicago-com ready (CANONICAL_HOST www, phone 773-365-9309). Roxy has Moniker access; waiting on her NS switch.
+- bloomingsmilesdentalstudio.com: confirmed already live on our CF (elle/rodney, Worker, 224-231-4638), as Judith said. Roxy's export for it is stale (Webflow) and was not used.
