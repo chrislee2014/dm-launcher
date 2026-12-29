@@ -25,3 +25,8 @@
 - Zone 3150ae3c27226d037bdb0b280e14f181 created (cash/tia), matching the sheet's NS. Domain at GoDaddy, DNS at SiteGround. Sheet row 97: client hadn't approved NS change (wanted to add records themselves), Buildouts No, no Worker. Chris chose the normal zone path anyway.
 - Records copied from public DNS, all DNS only: apex A 75.2.70.75 + 99.83.190.102, www + visit CNAME proxy-ssl.webflow.com, SiteGround hosts mail/ftp/autoconfig/autodiscover/ssh A 35.206.107.55, 5 Google MX, SPF, _dmarc, default._domainkey DKIM (TXT verified). No CAA/AAAA.
 - Not launchable until the build exists. Don't use the outside-DNS (SaaS) path for this domain now that a zone exists.
+
+## 2026-12-29: donato.ai + medspamarketing.com zones (Judith's 12-23 ticket in #technology-requests)
+- donato.ai: zone 4efc7d3a98f19a802f25a7028dd9cc7a (cash/tia). NS today GoDaddy ns07/ns08 (Bill's account). Copied: A @ 198.202.211.1, www CNAME cdn.webflow.com, 6 MX (Google + mx-verification 15), 4 apex TXT (twilio, asv, google-site-verification, openai). Worker donato-ai ready.
+- medspamarketing.com: zone 13e1e67e8192eacacbc22991c065e1dd (cash/tia). NS today another CF account (lovisa/ricardo), registrar GoDaddy (Bill). Copied: A @, www CNAME cdn.webflow.com, app CNAME medspamarketing.iconnode.com, HubSpot DKIM hs1/hs2 CNAMEs, 5 Google MX, SPF + dc-aa8e722993._spfm, _dmarc, 2 google-site-verification. Worker medspamarketing-com ready. Old-zone export still wanted.
+- All DNS only, TXT verified. No DNSSEC on either. Webflow domains must be removed from the Webflow sites at the switch (Judith/Bill).
