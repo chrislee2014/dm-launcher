@@ -16,3 +16,7 @@
 - Zone 1f495d4435a8326d9dc677a6d62e677c created (cash/tia). Records copied from Roxy's Moniker export, which matched public DNS exactly: A @ 198.202.211.1, www + visit CNAME cdn.webflow.com, 6 MX (Google + mx-verification 15), SPF (google + paubox), google-site-verification, paubox._domainkey DKIM (2-string TXT). All DNS only. No DNSSEC.
 - Worker bloomingsmileschicago-com ready (CANONICAL_HOST www, phone 773-365-9309). Roxy has Moniker access; waiting on her NS switch.
 - bloomingsmilesdentalstudio.com: confirmed already live on our CF (elle/rodney, Worker, 224-231-4638), as Judith said. Roxy's export for it is stale (Webflow) and was not used.
+
+## 2026-12-29: creek75.com zone
+- Zone 7784ef4090eaf40f93d7ac17c8162678 created (elle/rodney, matching the sheet). Domain at GoDaddy, NS on another CF account (clyde/kia), records there are DNS only so public DNS shows real values: A @ 198.202.211.1, www/visit/promo CNAME cdn.webflow.com, MX 0 creek75-com.mail.protection.outlook.com, SPF (outlook + sendinblue), Sendinblue-code, _dmarc, mail._domainkey + default._domainkey DKIM. All DNS only, TXT verified byte-for-byte. No autodiscover / M365 DKIM selectors exist publicly.
+- Worker creek75-com exists. Row on Hold (QA): don't launch until cleared. Asked Roxy for an export from the old CF account to catch names public DNS can't list.
