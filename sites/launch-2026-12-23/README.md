@@ -20,3 +20,8 @@
 ## 2026-12-29: creek75.com zone
 - Zone 7784ef4090eaf40f93d7ac17c8162678 created (elle/rodney, matching the sheet). Domain at GoDaddy, NS on another CF account (clyde/kia), records there are DNS only so public DNS shows real values: A @ 198.202.211.1, www/visit/promo CNAME cdn.webflow.com, MX 0 creek75-com.mail.protection.outlook.com, SPF (outlook + sendinblue), Sendinblue-code, _dmarc, mail._domainkey + default._domainkey DKIM. All DNS only, TXT verified byte-for-byte. No autodiscover / M365 DKIM selectors exist publicly.
 - Worker creek75-com exists. Row on Hold (QA): don't launch until cleared. Asked Roxy for an export from the old CF account to catch names public DNS can't list.
+
+## 2026-12-29: greatsmilefamilydentistry.com zone (Chris asked)
+- Zone 3150ae3c27226d037bdb0b280e14f181 created (cash/tia), matching the sheet's NS. Domain at GoDaddy, DNS at SiteGround. Sheet row 97: client hadn't approved NS change (wanted to add records themselves), Buildouts No, no Worker. Chris chose the normal zone path anyway.
+- Records copied from public DNS, all DNS only: apex A 75.2.70.75 + 99.83.190.102, www + visit CNAME proxy-ssl.webflow.com, SiteGround hosts mail/ftp/autoconfig/autodiscover/ssh A 35.206.107.55, 5 Google MX, SPF, _dmarc, default._domainkey DKIM (TXT verified). No CAA/AAAA.
+- Not launchable until the build exists. Don't use the outside-DNS (SaaS) path for this domain now that a zone exists.
