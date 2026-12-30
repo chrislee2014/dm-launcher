@@ -29,6 +29,8 @@ Enabled on the **dentalmarketing.com** zone by Chris, 2026-11-19.
 | www.masseyfamilydental.ca | 4bb4f21c-09e8-4013-8cf5-8bd3b60ccc6f | hostname + route ready 2026-12-30, waiting on client TXT (step 1) |
 | www.nestfamilydental.com | 7c0f90e0-df6f-4dc9-b572-f7f1143dcb9e | hostname + route ready 2026-12-30, waiting on client TXT (step 1) |
 | www.gracedentalsmiles.com | bfe7d162-5bbc-4370-9999-6ff805561057 | hostname + route ready 2026-12-30, waiting on client TXT (step 1) |
+| www.drkevinherring.com | e34bdbdb-424a-4526-b064-aa3df7c9aaf0 | hostname + route ready 2026-12-30, waiting on client TXT (step 1) |
+| www.familydentalcarealliston.com | 41c78441-9ef6-493a-ae2b-3554a2fab034 | hostname + route ready 2026-12-30, waiting on client TXT (step 1) |
 
 ## robinwoodsmiles.com launch notes (2026-11-19)
 

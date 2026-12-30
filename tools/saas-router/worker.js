@@ -4,6 +4,8 @@
 // Worker-less route. Unknown hostnames get a 404, never another client's site.
 // To add a client: add the hostname below and a service binding to its site Worker.
 const SITES = {
+  "www.familydentalcarealliston.com": "FAMILYDENTALCAREALLISTON",
+  "www.drkevinherring.com": "DRKEVINHERRING",
   "www.robinwoodsmiles.com": "ROBINWOODSMILES",
   "www.sweetpeasmiles.com": "SWEETPEASMILES",
   "www.firstchoicedentalky.com": "FIRSTCHOICEDENTALKY",

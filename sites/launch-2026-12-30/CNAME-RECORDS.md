@@ -90,3 +90,28 @@ DNS host: Cloudflare (client's own account). Custom hostname id `bfe7d162-5bbc-4
 | 2 | `@` | A | Redirect Pizza IP (was `198.202.211.1`) |
 
 Grace notes: the zone is on a Cloudflare account that isn't ours, with the proxy ON (so its real records are hidden). In their Cloudflare, the `www` CNAME must be **DNS only (grey cloud)**, and the bare domain record must be DNS only pointing at Redirect Pizza. The Worker `gracedentalsmiles-com` has CANONICAL_HOST empty; should be `www.gracedentalsmiles.com` (Judith).
+
+## drkevinherring.com
+DNS host: Wix. Custom hostname id `e34bdbdb-424a-4526-b064-aa3df7c9aaf0`.
+
+| Step | Host | Type | Value |
+|---|---|---|---|
+| 1 | `_cf-custom-hostname.www` | TXT | `f3a69d74-cbf6-417a-8726-b48e717cfac9` |
+| 1 | `_acme-challenge.www` | TXT | `SZUp5STXeLIh7aKpewvSf7Z3wD9ALZKu7UJGxTzRwRQ` |
+| 2 | `www` | CNAME | `sites.dentalmarketing.com` (was `cdn.webflow.com`) |
+| 2 | `@` | A | Redirect Pizza IP (was `198.202.211.1`) |
+
+Kevin Herring notes: Wix DNS (bare-domain change may not be allowed). visit. and promo. also point at Webflow; visit. redirects to the home page today and Judith wants that kept, so leave both untouched until Webflow is cancelled. Old pending zone 2c7356a4… deleted 2026-12-30 (Chris OK).
+
+## familydentalcarealliston.com
+DNS host: Hover. Custom hostname id `41c78441-9ef6-493a-ae2b-3554a2fab034`.
+
+| Step | Host | Type | Value |
+|---|---|---|---|
+| 1 | `_cf-custom-hostname.www` | TXT | `a2691426-e7f4-4bcb-b769-481c173e2119` |
+| 1 | `_acme-challenge.www` | TXT | `_eXZxkNzc3YCltZs0HIz9lntgPaRPO9tcjoJ7Ydz70g` |
+| 1 | `_acme-challenge.www` | TXT | `odEQheWolP6nUPsdpVTPeaQYJmyDdfyxuk-LyNkoXWM` |
+| 2 | `www` | CNAME | `sites.dentalmarketing.com` (was `proxy-ssl.webflow.com`) |
+| 2 | `@` | A | Redirect Pizza IP (was `75.2.70.75` and `99.83.190.102` (both go)) |
+
+Alliston notes: Hover DNS. Uses the newer Webflow targets, so the rollback values differ from the others. promo. is on Redirect Pizza, leave it. Old pending zone 71b487c1… deleted 2026-12-30 (Chris OK).
