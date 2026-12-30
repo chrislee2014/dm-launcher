@@ -1,0 +1,127 @@
+[
+ {
+  "domain": "bloomingsmileschicago.com",
+  "problems": [],
+  "worker": "bloomingsmileschicago-com",
+  "zone": "1f495d4435a8326d9dc677a6d62e677c",
+  "deploy": "2026-12-19T00:40 judith.sequen@dentalmarketing.com",
+  "canonical": "www.bloomingsmileschicago.com",
+  "title": "Welcome to Blooming Smiles Chicago | Dental Experts",
+  "tel": [
+   "tel:+17733659309"
+  ],
+  "sitemap": "https://www.bloomingsmileschicago.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "d59c9f36e0b1b673b531d0206487b854",
+    "type": "A",
+    "name": "bloomingsmileschicago.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "e1b396ef416e26bf0263f52484b151dc",
+    "type": "CNAME",
+    "name": "www.bloomingsmileschicago.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.bloomingsmileschicago.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "aramdentalstudio.com",
+  "problems": [],
+  "worker": "aramdentalstudio-com",
+  "zone": "5fcaa32fe96bccdf3f14d09a0c9e3986",
+  "deploy": "2026-12-30T17:17 judith.sequen@dentalmarketing.com",
+  "canonical": "www.aramdentalstudio.com",
+  "title": "Aram Dental Studio | Dentist in Scottsdale, AZ",
+  "tel": [
+   "tel:+14808643607"
+  ],
+  "sitemap": "https://www.aramdentalstudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "529ab65eb299e14128df3207faf18946",
+    "type": "A",
+    "name": "aramdentalstudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "d4287ce001ecb8a9824c73198834f364",
+    "type": "CNAME",
+    "name": "www.aramdentalstudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ },
+ {
+  "domain": "harbourdentalstudio.com",
+  "problems": [],
+  "worker": "harbourdentalstudio-com",
+  "zone": "c17542d35ed4cd07604a1b4ad3d3ae28",
+  "deploy": "2026-12-30T17:18 judith.sequen@dentalmarketing.com",
+  "canonical": "www.harbourdentalstudio.com",
+  "title": "Trusted Dentist in Old City Philadelphia | Harbour Dental Studio",
+  "tel": [
+   "tel:+14842075531"
+  ],
+  "sitemap": "https://www.harbourdentalstudio.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "ee3ce64d71c0866f75372e05510f1445",
+    "type": "A",
+    "name": "harbourdentalstudio.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "912620c4e9ab77a8eb49d6cc3f6a0cc5",
+    "type": "CNAME",
+    "name": "www.harbourdentalstudio.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]

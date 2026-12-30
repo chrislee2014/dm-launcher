@@ -8,3 +8,5 @@
   - Pending zones in our account would conflict with the CNAME (SaaS) path: drkevinherring.com (2c7356a4ba42b2c126773c30ea354810) and familydentalcarealliston.com (71b487c1509b39e40eafd9a591c16eb8). Deletion needs Chris's OK.
   - gracedentalsmiles.com is on a Cloudflare account that isn't ours (corey/shubhi, proxied); the sheet's "CloudFlare - Dental Marketing" doesn't match.
   - Only one SaaS hostname exists today (www.robinwoodsmiles.com).
+- Launched at Chris's go-ahead (~21:15 UTC): bloomingsmileschicago.com, aramdentalstudio.com, harbourdentalstudio.com (pf2.json, launch2.json). Phones matched old sites. Verified: www 200 from the Worker, apex + http 301 to www with path and query, robots points to sitemap.xml (200), MX unchanged. Sheet rows 95/101/103 updated (executions 85722-85724). Judith DMed. Roxy told creek75 records are complete.
+- Open: visit.bloomingsmileschicago.com still on Webflow (Judith).

@@ -1,0 +1,26 @@
+[
+ {
+  "domain": "bloomingsmileschicago.com",
+  "snapshot": [
+   "A bloomingsmileschicago.com 198.202.211.1 proxied=False",
+   "CNAME www.bloomingsmileschicago.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "aramdentalstudio.com",
+  "snapshot": [
+   "A aramdentalstudio.com 198.202.211.1 proxied=False",
+   "CNAME www.aramdentalstudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ },
+ {
+  "domain": "harbourdentalstudio.com",
+  "snapshot": [
+   "A harbourdentalstudio.com 198.202.211.1 proxied=False",
+   "CNAME www.harbourdentalstudio.com cdn.webflow.com proxied=False"
+  ],
+  "result": "launched"
+ }
+]
