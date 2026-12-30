@@ -5,6 +5,13 @@
 // To add a client: add the hostname below and a service binding to its site Worker.
 const SITES = {
   "www.robinwoodsmiles.com": "ROBINWOODSMILES",
+  "www.sweetpeasmiles.com": "SWEETPEASMILES",
+  "www.firstchoicedentalky.com": "FIRSTCHOICEDENTALKY",
+  "www.lifetimedentalbaldwin.com": "LIFETIMEDENTALBALDWIN",
+  "www.laperledental.ca": "LAPERLEDENTALCA",
+  "www.masseyfamilydental.ca": "MASSEYFAMILYDENTALCA",
+  "www.nestfamilydental.com": "NESTFAMILYDENTAL",
+  "www.gracedentalsmiles.com": "GRACEDENTALSMILES",
 };
 
 export default {
