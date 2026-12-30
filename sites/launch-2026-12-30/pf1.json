@@ -1,0 +1,45 @@
+[
+ {
+  "domain": "bloomingsmileschicago.com",
+  "problems": [],
+  "worker": "bloomingsmileschicago-com",
+  "zone": "1f495d4435a8326d9dc677a6d62e677c",
+  "deploy": "2026-12-19T00:40 judith.sequen@dentalmarketing.com",
+  "canonical": "www.bloomingsmileschicago.com",
+  "title": "Welcome to Blooming Smiles Chicago | Dental Experts",
+  "tel": [
+   "tel:+17733659309"
+  ],
+  "sitemap": "https://www.bloomingsmileschicago.com/sitemap.xml",
+  "web": [
+   "A @ 198.202.211.1",
+   "CNAME www cdn.webflow.com"
+  ],
+  "web_ids": [
+   {
+    "id": "d59c9f36e0b1b673b531d0206487b854",
+    "type": "A",
+    "name": "bloomingsmileschicago.com",
+    "content": "198.202.211.1",
+    "proxied": false,
+    "ttl": 1
+   },
+   {
+    "id": "e1b396ef416e26bf0263f52484b151dc",
+    "type": "CNAME",
+    "name": "www.bloomingsmileschicago.com",
+    "content": "cdn.webflow.com",
+    "proxied": false,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME visit.bloomingsmileschicago.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": []
+  }
+ }
+]
