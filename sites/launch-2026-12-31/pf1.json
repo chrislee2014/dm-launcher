@@ -1,0 +1,91 @@
+[
+ {
+  "domain": "donato.ai",
+  "problems": [
+   "sitemap not on domain",
+   "web records not the plain Webflow pair"
+  ],
+  "worker": "donato-ai",
+  "zone": "4efc7d3a98f19a802f25a7028dd9cc7a",
+  "deploy": "2026-12-23T20:42 judith.sequen@dentalmarketing.com",
+  "canonical": "www.donato.ai",
+  "title": "AI Agents Built for Business | Donato.ai",
+  "tel": [],
+  "sitemap": null,
+  "web": [
+   "AAAA @ 100:: [P]",
+   "AAAA www 100:: [P]"
+  ],
+  "web_ids": [
+   {
+    "id": "9f6a797d72526c2d37875d6bfbcc4778",
+    "type": "AAAA",
+    "name": "donato.ai",
+    "content": "100::",
+    "proxied": true,
+    "ttl": 1
+   },
+   {
+    "id": "d3c592b7cd26ce3518836f90328c0730",
+    "type": "AAAA",
+    "name": "www.donato.ai",
+    "content": "100::",
+    "proxied": true,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 1,
+   "aliases": [
+    "donato.so"
+   ]
+  }
+ },
+ {
+  "domain": "medspamarketing.com",
+  "problems": [
+   "web records not the plain Webflow pair"
+  ],
+  "worker": "medspamarketing-com",
+  "zone": "13e1e67e8192eacacbc22991c065e1dd",
+  "deploy": "2026-12-23T20:42 judith.sequen@dentalmarketing.com",
+  "canonical": "www.medspamarketing.com",
+  "title": "Med Spa Marketing | Marketing for Medical Spas",
+  "tel": [
+   "tel:18556191504"
+  ],
+  "sitemap": "https://www.medspamarketing.com/sitemap.xml",
+  "web": [
+   "AAAA @ 100:: [P]",
+   "AAAA www 100:: [P]"
+  ],
+  "web_ids": [
+   {
+    "id": "c50027e26aa7b1af35a17956f7abff4d",
+    "type": "AAAA",
+    "name": "medspamarketing.com",
+    "content": "100::",
+    "proxied": true,
+    "ttl": 1
+   },
+   {
+    "id": "abb5c367e004fbaf6658a7d30ae3ecc8",
+    "type": "AAAA",
+    "name": "www.medspamarketing.com",
+    "content": "100::",
+    "proxied": true,
+    "ttl": 1
+   }
+  ],
+  "other_webflow": [
+   "CNAME mobile.medspamarketing.com"
+  ],
+  "pagerules": [],
+  "hubspot": {
+   "companies": 0,
+   "aliases": []
+  }
+ }
+]
